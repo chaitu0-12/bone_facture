@@ -1,0 +1,9 @@
+# Dependencies
+node_modules/
+
+# Environment files
+backend/.env
+.env
+
+# Local model binaries
+models/*.pth
